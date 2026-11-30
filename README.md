@@ -176,6 +176,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Octomind](https://octomind.dev/) 💰 — AI E2E test generation and maintenance.
 - [Meticulous](https://www.meticulous.ai/) 💰 — Auto-generates and maintains UI tests.
 - [Momentic](https://momentic.ai/) 💰 — Low-code AI testing platform.
+- [progon](https://github.com/rebaseandpanic/progon) 🟢 🏠 — Runs tests on shared VMs in one command, with framework adapters and token-saving summaries for coding agents.
 - [Sedum](https://github.com/sedum-dev/sedum) 🟢 🆓 — Plain-English browser tests on Playwright that hand failures to your coding agent as a Markdown report.
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) 🟢 — A thin trusted-host experiment runner for historical Ledger tasks, supplied coding prompts, and workflows.
 
