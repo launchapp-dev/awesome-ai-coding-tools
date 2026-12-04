@@ -96,6 +96,7 @@ Lower-level CLI tooling that pairs with agents or runs solo.
 - [agenttrace](https://github.com/luoyuctl/agenttrace) 🟢 — Local CLI/TUI for replaying and diagnosing Codex CLI and coding-agent sessions.
 - [aichat](https://github.com/sigoden/aichat) 🟢 — All-in-one CLI chat & agent in Rust.
 - [ax](https://github.com/Necmttn/ax) 🟢 — Local agent telemetry and recall.
+- [bylines](https://github.com/kaamura-ai/bylines) 🟢 🆓 — Verifies AI agent work by replaying session transcripts from Claude Code, Codex, Gemini CLI and others, producing a pass/fail receipt for a repo or pull request.
 - [Cage](https://github.com/vitalik1921/cage) 🟢 — TypeScript contract harness that gates Claude Code or Codex on spec compatibility, invariant-linked tests, and fresh reviews.
 - [codex-profiles](https://github.com/Ducksss/codex-profiles) 🟢 — Small Bash utility for switching Codex CLI and Desktop accounts with isolated `CODEX_HOME` profiles.
 - [dev-diagnosis](https://github.com/WJDdidi-1/dev-doctor) 🟢 — Zero-dependency Node.js CLI that scores a repo 0–100 for AI-agent context hygiene and reports the token cost of files agents shouldn't read, with the .aiignore fixes to exclude them.
