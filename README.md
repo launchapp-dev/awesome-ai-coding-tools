@@ -292,6 +292,7 @@ Frontier and open-weight models with strong code performance.
 - [Hannibal046/Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) — Broader LLM landscape.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — LLM application examples.
 - [ianwieds/awesome-ai-agents](https://github.com/ianwieds/awesome-ai-agents) — AI agents broadly, with a 115-entry coding agents section.
+- [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) — Free tiers and trial credits of LLM APIs, dated and sourced, for picking a model API to plug into a coding agent.
 
 ---
 
