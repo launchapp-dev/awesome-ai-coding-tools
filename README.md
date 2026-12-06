@@ -104,6 +104,7 @@ Lower-level CLI tooling that pairs with agents or runs solo.
 - [Folkbench Switch](https://folkbench.com/en/switch?utm_source=github&utm_medium=awesome&utm_campaign=launchapp-dev-awesome-ai-coding-tools) 🟢 🆓 — Desktop app (macOS/Windows, beta) that writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff, and parks Codex's official login credentials until you switch back.
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) 🟢 🏠 - Developer-alpha Rust store for coding-agent memory with encrypted, append-only records and scoped MCP access.
 - [Kolega Code](https://github.com/kolega-ai/kolega-code) 🆓 🏠 — Source-available terminal coding agent where the model writes its own multi-agent workflows (Gigacode), provider-agnostic with MCP support.
+- [Lidnight](https://lidnight.app/en/?from=awesome) 🆓 💰 — Native macOS menu bar app for Claude Code, Codex, Antigravity, Gemini CLI, and Kiro. Keeps a lid-closed MacBook awake only while agents run, shows session/limit bars, and forwards permission prompts to your phone over an encrypted relay.
 - [llm](https://github.com/simonw/llm) 🟢 — Simon Willison's CLI for talking to any LLM. Plugin ecosystem.
 - [mods](https://github.com/charmbracelet/mods) 🟢 — Charm's AI for the command line. Pipes-friendly.
 - [OMK](https://github.com/dmae97/omk) 🟢 — Open-source multi-agent coding CLI for the terminal, written in TypeScript (MIT), that lets you switch models mid-session and treats a goal as finished only when your test passes.
