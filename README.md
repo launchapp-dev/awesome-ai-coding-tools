@@ -305,3 +305,8 @@ Found a tool we missed? Open a PR. See [contributing.md](contributing.md) for in
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, [LaunchApp](https://github.com/launchapp-dev) has waived all copyright and related or neighboring rights to this work.
+
+
+---
+
+Built and maintained by [Launchapp](https://launchapp.dev), a founder-led AI and software engineering company. We train AI, build with AI, and train teams to use it. Need help with [getting your team productive with AI coding tools](https://launchapp.dev/services/ai-team-training)? [Talk to the founders](https://launchapp.dev/contact).
