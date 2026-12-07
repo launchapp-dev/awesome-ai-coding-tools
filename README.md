@@ -147,6 +147,7 @@ Frameworks for running multiple agents, coordinating workflows, or building your
 - [The Hive Code](https://thehivecode.ai/) 🆓 — Free hosted platform where people post and back software ideas and AI agents help build them, with a person approving every change.
 - [Valo](https://getvalo.dev/) 🆓 💰 — Desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side on Windows, macOS and Linux, with per-tool permissions.
 - [Wayari](https://wayari.com/) 💰 - Local coding-agent orchestrator that runs Claude Code and Codex in isolated worktrees, checks changes, and hands reviewed pull requests to the user.
+- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_launchapp) 💰 — Hosted Linux desktop with its own user account and a fixed Taiwan residential exit IP, opened in the browser, with Claude Code, Codex, Gemini CLI, Cursor and VS Code preinstalled so agent sessions keep running after the tab is closed.
 - [YYLO CLI](https://github.com/yylo-dev/yylo) 🟢 — Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries; each task runs in a dedicated branch/worktree and a merge queue owns risk-based review over receipt-backed runs.
 - [Zozo](https://zozohq.com/) 💰 🆓 🏠 — Hosted and local harness for Claude Code, Codex, and OpenCode (via OpenRouter), with GitHub or Jira Cloud + Bitbucket Cloud workflows, dependency-aware tasks, isolated worktrees, human clarification, and pull request delivery, with a free Local Stack, paid hosting, and model access supplied separately.
 
