@@ -152,6 +152,7 @@ Frameworks for running multiple agents, coordinating workflows, or building your
 - [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_launchapp) 💰 — Hosted Windows desktop (Windows Server 2022) opened in the browser, one personal Windows account per user, with Claude Code, Codex, Cursor and VS Code preinstalled and the desktop kept as you left it after the tab is closed.
 - [YYLO CLI](https://github.com/yylo-dev/yylo) 🟢 — Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries; each task runs in a dedicated branch/worktree and a merge queue owns risk-based review over receipt-backed runs.
 - [Zozo](https://zozohq.com/) 💰 🆓 🏠 — Hosted and local harness for Claude Code, Codex, and OpenCode (via OpenRouter), with GitHub or Jira Cloud + Bitbucket Cloud workflows, dependency-aware tasks, isolated worktrees, human clarification, and pull request delivery, with a free Local Stack, paid hosting, and model access supplied separately.
+- [System One API](https://system-one.dev/en/api) 🟢 🆓 — Multi-provider AI agents API/SDK (`@system-one-ai/core`). Swappable providers. OSS: https://github.com/ziyu/system-one-sdk (stars≈2, early).
 
 ## Code Review & PR Automation
 
