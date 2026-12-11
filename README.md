@@ -245,6 +245,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [Official MCP servers](https://github.com/modelcontextprotocol/servers) 🟢 — Reference implementations (filesystem, git, GitHub, Slack, etc).
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) 🟢 🆓 — Native macOS app whose built-in MCP server lets coding agents see and drive the Android Emulator and phones: screenshots and UI tree in dp, taps, logcat, dark mode, font scale, RTL.
 - [UCU](https://github.com/betoxf/universal-computer-use) 🟢 🆓 — Local macOS MCP server that lets Claude Code, OpenCode and other agents use desktop apps in the background without moving the pointer or taking focus.
+- [Zaru](https://myzaru.com/) 🆓 — Hosted MCP gateway that gives Claude Code, Cursor and other coding clients one endpoint for their tools.
 
 ## DevOps & CI/CD
 
