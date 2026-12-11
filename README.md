@@ -231,6 +231,7 @@ For when you want to own the stack.
 
 Anthropic's open standard for connecting AI tools to data sources and capabilities.
 
+- [500Toolbox](https://www.500toolbox.com/api/mcp) 🆓 — Hosted MCP server with 30 tools that let coding agents convert documents, check broken links and capture website screenshots.
 - [Aident Loadout](https://aident.ai) 🆓 — Remote MCP that connects Codex, Claude Code, Cursor and ChatGPT to 1,000+ apps and 400+ Skills through one setup.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Curated MCP server directory.
 - [CallMeMCP](https://github.com/radres/call-me) 🟢 💰 — Hosted MCP server that lets a coding agent ring the developer's iPhone, ask a question aloud and get the spoken answer back as text; the iPhone app needs a paid subscription.
