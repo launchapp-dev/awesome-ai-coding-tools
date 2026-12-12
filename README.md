@@ -234,6 +234,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 
 - [500Toolbox](https://www.500toolbox.com/api/mcp) 🆓 — Hosted MCP server with 30 tools that let coding agents convert documents, check broken links and capture website screenshots.
 - [Aident Loadout](https://aident.ai) 🆓 — Remote MCP that connects Codex, Claude Code, Cursor and ChatGPT to 1,000+ apps and 400+ Skills through one setup.
+- [AutoCat Scan](https://github.com/ij8055563-wq/auto-cat/tree/main/mcp) 🟢 🆓 — Read-only Solana MCP server for coding agents: a mint or ticker in, then price, market cap, holders, mint and freeze authority, LP locked and a RugCheck score out, plus explanations for 50 Solana errors, with no API key or wallet required.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Curated MCP server directory.
 - [CallMeMCP](https://github.com/radres/call-me) 🟢 💰 — Hosted MCP server that lets a coding agent ring the developer's iPhone, ask a question aloud and get the spoken answer back as text; the iPhone app needs a paid subscription.
 - [CurlShot MCP](https://github.com/SergiuPogor/curlshot-mcp) 🆓 💰 — Hosted MCP server that lets coding agents screenshot a web page as an image, PDF or scrolling video, on phone, tablet or desktop presets.
