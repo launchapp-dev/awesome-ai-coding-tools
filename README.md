@@ -182,6 +182,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Emuly](https://github.com/codewarnab/emuly) 🟢 🆓 🏠 — Free Android emulator in the cloud that runs in your own GitHub Codespaces, with a CLI and HTTP API so coding agents can install apps, tap, type and take screenshots to test mobile apps.
 - [Meticulous](https://www.meticulous.ai/) 💰 — Auto-generates and maintains UI tests.
 - [Momentic](https://momentic.ai/) 💰 — Low-code AI testing platform.
+- [progon](https://github.com/rebaseandpanic/progon) 🟢 🏠 — Runs tests on shared VMs in one command, with framework adapters and token-saving summaries for coding agents.
 - [Sedum](https://github.com/sedum-dev/sedum) 🟢 🆓 — Plain-English browser tests on Playwright that hand failures to your coding agent as a Markdown report.
 - [TestSprite](https://www.testsprite.com) 💰 🆓 — AI testing agent that runs end-to-end and API tests against a live app and hands each failure back to the coding agent through an open-source CLI.
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) 🟢 — A thin trusted-host experiment runner for historical Ledger tasks, supplied coding prompts, and workflows.
