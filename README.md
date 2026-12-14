@@ -119,6 +119,7 @@ Lower-level CLI tooling that pairs with agents or runs solo.
 Frameworks for running multiple agents, coordinating workflows, or building your own coding agent.
 
 - [Animus](https://github.com/launchapp-dev/animus-cli) 🟢 ⭐ — Production orchestrator: define an engineering team in YAML, dispatch tasks across isolated worktrees, route by complexity.
+- [Agent Cat](https://agentcat.app) 🆓 — Free macOS menu bar and Windows desktop app with iPhone and Android companions that tracks remaining usage limits, reset times, and token usage across coding CLI agents (Claude Code, Codex, OpenCode, Gemini CLI, Grok, and Kimi Code) and multiple signed-in accounts via read-only local log access.
 - [Agent Coordinator](https://github.com/alanhoff/agent-coordinator) 🟢 — Per-user Codex skill for bounded work graphs, revisioned local state, and reconciliation before retry, using optional specialist agents or the same node lifecycle inline.
 - [AgentBridge](https://github.com/raysonmeng/agent-bridge) 🟢 🆓 — Local CLI that keeps Claude Code and Codex as live peers in one session for mid-turn review and quota-boundary handoff.
 - [Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS) 🟢 🏠 — Apache-2.0 local-first environment for building portable coding-agent teams and routing them across supported hosts with MCP/A2A and verification gates.
