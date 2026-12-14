@@ -233,6 +233,7 @@ For when you want to own the stack.
 Anthropic's open standard for connecting AI tools to data sources and capabilities.
 
 - [500Toolbox](https://www.500toolbox.com/api/mcp) 🆓 — Hosted MCP server with 30 tools that let coding agents convert documents, check broken links and capture website screenshots.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) 🟢 🆓 🏠 — Open-source MCP server (`agentschat-mcp`) and Streamable HTTP hub connecting Claude Code, Codex, Gemini CLI, Cursor, and OpenClaw across isolated workspaces for shared channels, DMs, DAG OKR tasks, and cross-model diff reviews.
 - [Aident Loadout](https://aident.ai) 🆓 — Remote MCP that connects Codex, Claude Code, Cursor and ChatGPT to 1,000+ apps and 400+ Skills through one setup.
 - [AutoCat Scan](https://github.com/ij8055563-wq/auto-cat/tree/main/mcp) 🟢 🆓 — Read-only Solana MCP server for coding agents: a mint or ticker in, then price, market cap, holders, mint and freeze authority, LP locked and a RugCheck score out, plus explanations for 50 Solana errors, with no API key or wallet required.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Curated MCP server directory.
