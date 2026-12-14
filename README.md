@@ -157,6 +157,7 @@ Frameworks for running multiple agents, coordinating workflows, or building your
 
 Tools that review pull requests, suggest improvements, or gate merges.
 
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) 💰 🆓 — Batch-detects AI-generated code with per-file AI-likelihood scores and exportable PDF/CSV reports; free single-file screening, Pro for batch ZIP scans.
 - [Bubo](https://github.com/mountainowl/bubo) 🟢 🆓 🏠 — Self-hosted AI code reviewer for GitHub and GitLab that posts evidence-backed inline findings or LGTM and learns from repository feedback.
 - [CodeOtter](https://codeotter.io/) 🟢 🆓 🏠 — Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates and posts inline fixes using local GGUF models or your own API key.
 - [code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill) 🟢 🆓 🏠 — Static-first code review skill for Claude Code and Codex with four evidence probes and a JSON-derived merge gate.
