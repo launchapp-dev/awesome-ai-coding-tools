@@ -233,6 +233,7 @@ For when you want to own the stack.
 
 Anthropic's open standard for connecting AI tools to data sources and capabilities.
 
+- [12happy MCP](https://github.com/12happyhq/12happy-mcp) 🟢 🆓 💰 — Stdio MCP server for 12happy uptime monitoring that lets a coding agent run a check on a monitor right after a deploy, open a maintenance window around it, and read or acknowledge the incidents that follow.
 - [500Toolbox](https://www.500toolbox.com/api/mcp) 🆓 — Hosted MCP server with 30 tools that let coding agents convert documents, check broken links and capture website screenshots.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) 🟢 🆓 🏠 — Open-source MCP server (`agentschat-mcp`) and Streamable HTTP hub connecting Claude Code, Codex, Gemini CLI, Cursor, and OpenClaw across isolated workspaces for shared channels, DMs, DAG OKR tasks, and cross-model diff reviews.
 - [AI Detector](https://github.com/CancelYourSaas/ai-detector) 🟢 🆓 🏠 — MIT-licensed MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos, using explainable tell rules plus a local open-weights classifier.
