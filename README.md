@@ -147,6 +147,7 @@ Frameworks for running multiple agents, coordinating workflows, or building your
 
 Tools that review pull requests, suggest improvements, or gate merges.
 
+- [AI PR Reviewer BYOK](https://github.com/mubarak-saeed/ai-pr-reviewer) 🟢 — Zero-server GitHub Action for BYOK AI pull request reviews with Gemini, OpenAI, or Anthropic, posting one summary and deduplicated inline suggested changes.
 - [Bubo](https://github.com/mountainowl/bubo) 🟢 🆓 🏠 — Self-hosted AI code reviewer for GitHub and GitLab that posts evidence-backed inline findings or LGTM and learns from repository feedback.
 - [CodeOtter](https://codeotter.io/) 🟢 🆓 🏠 — Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates and posts inline fixes using local GGUF models or your own API key.
 - [code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill) 🟢 🆓 🏠 — Static-first code review skill for Claude Code and Codex with four evidence probes and a JSON-derived merge gate.
