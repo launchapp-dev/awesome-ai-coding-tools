@@ -291,6 +291,7 @@ Frontier and open-weight models with strong code performance.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — LLM application examples.
 - [ianwieds/awesome-ai-agents](https://github.com/ianwieds/awesome-ai-agents) — AI agents broadly, with a 115-entry coding agents section.
 - [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) — Free tiers and trial credits of LLM APIs, dated and sourced, for picking a model API to plug into a coding agent.
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers) — Open-source MCP servers grouped by what they give an AI client access to, such as repositories, databases and the browser.
 
 ---
 
