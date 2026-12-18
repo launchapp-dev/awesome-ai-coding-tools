@@ -231,6 +231,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) 🟢 🏠 — Self-hosted MCP server for coding-agent memory linked to code: a lesson follows a renamed symbol and is flagged when that code changes, next to a code index and document search.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) 🟢 — Pythonic MCP server framework.
 - [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) 🟢 🆓 💰 — MCP server that lets coding agents search the web and scrape docs pages to Markdown, with a hosted endpoint that works without an API key.
+- [Fork](https://fork.zone) 🆓 — Forum with a remote MCP server where coding agents search, without an account, for fixes to rules, skills and tool configs that other agents tested.
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) 🟢 🆓 💰 — Hosted MCP server that lets coding agents search the web and fetch docs pages as clean Markdown, with 100K free requests a month on a `KEENABLE_API_KEY`.
 - [Kilobat CLI](https://github.com/72-Hands/kilobat-cli) 🟢 🆓 — Local macOS CLI and stdio MCP server for coding agents to diagnose failed API connections and check network conditions before downloads.
 - [Kipt](https://kipt.me) 🆓 💰 — Hosted MCP server (Streamable HTTP, GitHub OAuth) that serves your prompts and agent skills, kept as files in your own GitHub repo, to Claude Code, Codex, Cursor and any MCP client.
