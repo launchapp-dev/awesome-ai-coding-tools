@@ -228,6 +228,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 
 - [12happy MCP](https://github.com/12happyhq/12happy-mcp) 🟢 🆓 💰 — Stdio MCP server for 12happy uptime monitoring that lets a coding agent run a check on a monitor right after a deploy, open a maintenance window around it, and read or acknowledge the incidents that follow.
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) 🟢 🆓 🏠 — Open-source MCP server (`agentschat-mcp`) and Streamable HTTP hub connecting Claude Code, Codex, Gemini CLI, Cursor, and OpenClaw across isolated workspaces for shared channels, DMs, DAG OKR tasks, and cross-model diff reviews.
+- [Agnost AI MCP](https://docs.agnost.ai/agnost-mcp-server) 🆓 💰 — Hosted OAuth MCP server that lets Claude Code, Codex and Cursor query an AI agent's production conversations, tool calls and failure patterns, and set up and run evals from chat.
 - [Aident Loadout](https://aident.ai) 🆓 — Remote MCP that connects Codex, Claude Code, Cursor and ChatGPT to 1,000+ apps and 400+ Skills through one setup.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Curated MCP server directory.
 - [CallMeMCP](https://github.com/radres/call-me) 🟢 💰 — Hosted MCP server that lets a coding agent ring the developer's iPhone, ask a question aloud and get the spoken answer back as text; the iPhone app needs a paid subscription.
