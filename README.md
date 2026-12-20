@@ -267,6 +267,7 @@ Frontier and open-weight models with strong code performance.
 - [CLAUDE.md convention](https://code.claude.com/docs/en/memory) — Project-level instructions for Claude Code.
 - [Clogmeter](https://clogmeter.vercel.app) 🆓 💰 — Browser-only AGENTS.md / CLAUDE.md / Cursor rules / skills inspector: token weight, duplicate and conflict detection, trimmed export.
 - [Cursor Rules](https://cursor.com/docs/context/rules) — Cursor's rules format (also adopted by other tools).
+- [FewerOC](https://github.com/DanielStrandt/FewerOC) 🆓 — Free, non-open-source OpenCode V2 plugin that deterministically trims redundant old tool results before each request and keeps digest-verified recovery handles to restore omitted content.
 - [files-to-prompt](https://github.com/simonw/files-to-prompt) 🟢 — CLI to bundle files into a prompt.
 - [Loadout](https://loadout-blush.vercel.app) 🆓 — Free + Pro version-pinned AI coding rule packs for Cursor, Copilot, Continue, Aider, Windsurf, and Codex so agents follow project conventions.
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) 🟢 🏠 — Self-hosted web app and CLI that turn one set of coding rules into the rule files of 30 tools (AGENTS.md, CLAUDE.md, Cursor rules, Copilot instructions and more), with blueprints a team can share.
