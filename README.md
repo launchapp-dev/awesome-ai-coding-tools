@@ -167,6 +167,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Ellipsis](https://www.ellipsis.dev/) 💰 🆓 — Managed agent platform that runs Claude Code, Codex and Gemini agents in the cloud from config files in your repo, with a free tier.
 - [Diamond by Graphite](https://graphite.com/features/ai-reviews) 💰 — PR review built into Graphite's stack.
 - [Kodus](https://kodus.io/) 🟢 🆓 💰 🏠 — Open-source AI code review platform that reviews pull requests with repository context, custom rules, BYOK, and self-hosting support.
+- [SuperDiffs](https://www.superdiffs.com/) 💰 🆓 — GitHub App that reviews pull requests and comments only when it can name how the code fails, after a second AI pass checks each finding against the code.
 
 ## Testing & QA
 
