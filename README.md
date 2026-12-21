@@ -204,6 +204,7 @@ Prompt-to-app tools — for prototyping or full apps.
 - [Greta.sh](https://greta.sh/) 🆓 💰 — Prompt-to-app builder that generates a full-stack web app with user accounts, a database and file uploads, with one-click deploy to a custom domain.
 - [Lovable](https://lovable.dev/) 💰 🆓 — End-to-end app generator with deploy.
 - [Replit Agent](https://replit.com/) 💰 — In-browser app generation + hosting.
+- [Seele AI](https://www.seeles.ai/) 💰 🆓 — Browser game builder that generates code and assets from prompts and lets developers playtest changes in place.
 - [Tempo](https://www.tempo.new/) 💰 — Visual + AI React app builder.
 - [ThreeNative Studio](https://threenative.com/studio/) 💰 — Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export.
 - [WeInc](https://we.inc/) 💰 🆓 — Prompt-to-site builder for websites, stores and web apps; edit by chat or point-and-click, publish to your own domain, white-label for agencies.
