@@ -273,6 +273,7 @@ Frontier and open-weight models with strong code performance.
 
 - [Apparent](https://app.tryapparent.com/) 🟢 🆓 — A macOS and Linux screen recorder that turns a narrated visual bug report into annotated frames, a timed transcript, and a click timeline for coding agents.
 - [CLAUDE.md convention](https://code.claude.com/docs/en/memory) — Project-level instructions for Claude Code.
+- [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) 🟢 🆓 — Zero-dependency Rust CLI that locally compresses prompts and context, estimates tokens, dedupes logs, compacts JSON, and summarizes long Claude chats to stretch usage limits.
 - [Clogmeter](https://clogmeter.vercel.app) 🆓 💰 — Browser-only AGENTS.md / CLAUDE.md / Cursor rules / skills inspector: token weight, duplicate and conflict detection, trimmed export.
 - [Cursor Rules](https://cursor.com/docs/context/rules) — Cursor's rules format (also adopted by other tools).
 - [FewerOC](https://github.com/DanielStrandt/FewerOC) 🆓 — Free, non-open-source OpenCode V2 plugin that deterministically trims redundant old tool results before each request and keeps digest-verified recovery handles to restore omitted content.
