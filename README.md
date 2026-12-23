@@ -271,6 +271,7 @@ Frontier and open-weight models with strong code performance.
 - **Closed:** [Claude Sonnet/Opus 4.x](https://www.anthropic.com/), [GPT-5 / o-series](https://openai.com/), [Gemini 2.5/3 Pro](https://ai.google.dev/)
 - **Open weights:** [Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder), [DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder), [Codestral](https://mistral.ai/news/codestral/), [StarCoder2](https://github.com/bigcode-project/starcoder2)
 - **Gateways:** [Vectoree](https://vectoree.ai) 💰 — Pay-as-you-go OpenAI-compatible gateway for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek, plus auth, Postgres and object storage, a CLI and agent skill, and a $5 welcome credit after CLI login and project link
+- [**Teapot Router**](https://teapotrouter.com) 💰 — Pay-as-you-go gateway for coding agents: one key serves OpenAI- and Anthropic-compatible endpoints across GPT and Claude family models, with itemized per-request cost records, a public machine-readable pricing page, and a refundable 3 USD minimum top-up.
 
 ## Prompt & Context Engineering
 
