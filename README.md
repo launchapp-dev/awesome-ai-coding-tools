@@ -93,6 +93,7 @@ Lower-level CLI tooling that pairs with agents or runs solo.
 - [ax](https://github.com/Necmttn/ax) 🟢 — Local agent telemetry and recall.
 - [bylines](https://github.com/kaamura-ai/bylines) 🟢 🆓 — Verifies AI agent work by replaying session transcripts from Claude Code, Codex, Gemini CLI and others, producing a pass/fail receipt for a repo or pull request.
 - [Cage](https://github.com/vitalik1921/cage) 🟢 — TypeScript contract harness that gates Claude Code or Codex on spec compatibility, invariant-linked tests, and fresh reviews.
+- [claude-kk](https://claude.kk666.best) 💰 — Desktop client by CLAUDECLUB that sets up the Claude Code environment in one click — install, sign in, and start coding without manual proxy, environment, or login configuration.
 - [codex-profiles](https://github.com/Ducksss/codex-profiles) 🟢 — Small Bash utility for switching Codex CLI and Desktop accounts with isolated `CODEX_HOME` profiles.
 - [Folkbench Switch](https://folkbench.com/en/switch) 🟢 🆓 — Desktop app (macOS/Windows, beta) that writes a saved API endpoint and key into Claude Code, Codex and Gemini CLI configs after showing a diff, and parks Codex's official login credentials until you switch back.
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) 🟢 🏠 - Developer-alpha Rust store for coding-agent memory with encrypted, append-only records and scoped MCP access.
