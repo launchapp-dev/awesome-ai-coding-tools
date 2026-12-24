@@ -298,6 +298,7 @@ Frontier and open-weight models with strong code performance.
 
 - [AIHOT Coding Model Leaderboard](https://aihot.news/leaderboard/category/coding) 🆓 — Chinese-language comparison of coding models using published third-party benchmark results for software engineering and terminal tasks.
 - [Anthropic's Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Patterns for production agents.
+- [Codex_King](https://github.com/lsszz2100/Codex_King) 🟢 🆓 — Korean 100-chapter guide from Codex CLI setup to a one-person SaaS, covering config.toml, AGENTS.md, MCP, Skills, Hooks and the SDK.
 - [Fair PR Review Checklist](https://github.com/gustavojstrevisani/fair-pr-review-checklist) 🟢 🆓 — Evidence-first AI-assisted pull request review prompt and ship checklist focused on correctness, tests, data, and delivery risk.
 - [STOP conditions for AI agent PRs](https://chopragunji.gumroad.com/l/zpnmdn) 🆓 — One-pager of merge-blocking checks for AI-authored pull requests (secrets, blast radius, mixed concerns, rollback, prompt/tool surfaces).
 - [SWE-bench](https://www.swebench.com/) — Benchmark for resolving real GitHub issues.
