@@ -208,7 +208,7 @@ Prompt-to-app tools — for prototyping or full apps.
 - [Lovable](https://lovable.dev/) 💰 🆓 — End-to-end app generator with deploy.
 - [OmniBuild Better](https://omnibuildbetter.com/) 🆓 💰 — Browser-based AI app builder that saves editable projects, previews changes, and exports the generated source as a ZIP.
 - [Replit Agent](https://replit.com/) 💰 — In-browser app generation + hosting.
-- [Seele AI](https://www.seeles.ai/) 💰 🆓 — Browser game builder that generates code and assets from prompts and lets developers playtest changes in place.
+- [Seele AI](https://www.seeles.ai/) 💰 🆓 — Build and playtest games in the browser or use [the MCP integration](https://www.seeles.ai/mcp) to create and revise the same projects from a coding agent.
 - [Tempo](https://www.tempo.new/) 💰 — Visual + AI React app builder.
 - [ThreeNative Studio](https://threenative.com/studio/) 💰 — Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export.
 - [WeInc](https://we.inc/) 💰 🆓 — Prompt-to-site builder for websites, stores and web apps; edit by chat or point-and-click, publish to your own domain, white-label for agencies.
