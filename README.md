@@ -249,6 +249,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [MartLLM](https://github.com/AL-Global-Org/martllm) 🟢 💰 — Hosted MCP server and OpenAI-style API for image, video and music models, with a quote tool that prices a call before it runs so a coding agent can refuse one over a ceiling.
 - [MCP Specification](https://modelcontextprotocol.io/) — The spec.
 - [mcp-agent](https://github.com/lastmile-ai/mcp-agent) 🟢 — Build agents on top of MCP.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Cloud memory shared across AI Agents such as Claude Code, Codex, Cursor and OpenCode, through a stdio MCP server, CLI and host adapters.
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) 🆓 — Hosted MCP server and agent plugin (Claude Code, Codex, Gemini CLI) that lets coding agents check npm packages for malware, known vulnerabilities, maintainer changes and install scripts before installing them, with no API key.
 - [Official MCP servers](https://github.com/modelcontextprotocol/servers) 🟢 — Reference implementations (filesystem, git, GitHub, Slack, etc).
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) 🟢 🆓 — Native macOS app whose built-in MCP server lets coding agents see and drive the Android Emulator and phones: screenshots and UI tree in dp, taps, logcat, dark mode, font scale, RTL.
