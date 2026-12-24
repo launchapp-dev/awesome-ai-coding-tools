@@ -201,12 +201,12 @@ Tools that review pull requests, suggest improvements, or gate merges.
 
 Prompt-to-app tools — for prototyping or full apps.
 
-- [OmniBuild Better](https://omnibuildbetter.com/) 🆓 💰 — Browser-based AI app builder that saves editable projects, previews changes, and exports the generated source as a ZIP.
 - [v0](https://v0.app/) ⭐ 💰 🆓 — Vercel's UI generator. React + Tailwind output.
 - [AppWizzy](https://appwizzy.com/) 🆓 💰 — AI web app builder with dedicated cloud development VMs, runtime templates, and Git-based source editing.
 - [Bolt.new](https://bolt.new/) 🆓 💰 — StackBlitz's full-stack web app builder.
 - [Greta.sh](https://greta.sh/) 🆓 💰 — Prompt-to-app builder that generates a full-stack web app with user accounts, a database and file uploads, with one-click deploy to a custom domain.
 - [Lovable](https://lovable.dev/) 💰 🆓 — End-to-end app generator with deploy.
+- [OmniBuild Better](https://omnibuildbetter.com/) 🆓 💰 — Browser-based AI app builder that saves editable projects, previews changes, and exports the generated source as a ZIP.
 - [Replit Agent](https://replit.com/) 💰 — In-browser app generation + hosting.
 - [Seele AI](https://www.seeles.ai/) 💰 🆓 — Browser game builder that generates code and assets from prompts and lets developers playtest changes in place.
 - [Tempo](https://www.tempo.new/) 💰 — Visual + AI React app builder.
