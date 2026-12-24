@@ -208,7 +208,7 @@ Prompt-to-app tools — for prototyping or full apps.
 - [Lovable](https://lovable.dev/) 💰 🆓 — End-to-end app generator with deploy.
 - [OmniBuild Better](https://omnibuildbetter.com/) 🆓 💰 — Browser-based AI app builder that saves editable projects, previews changes, and exports the generated source as a ZIP.
 - [Replit Agent](https://replit.com/) 💰 — In-browser app generation + hosting.
-- [Seele AI](https://www.seeles.ai/) 💰 🆓 — Browser game builder that generates code and assets from prompts and lets developers playtest changes in place.
+- [Seele AI](https://www.seeles.ai/) 💰 🆓 — Build and playtest games in the browser or use [the MCP integration](https://www.seeles.ai/mcp) to create and revise the same projects from a coding agent.
 - [Tempo](https://www.tempo.new/) 💰 — Visual + AI React app builder.
 - [ThreeNative Studio](https://threenative.com/studio/) 💰 — Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export.
 - [WeInc](https://we.inc/) 💰 🆓 — Prompt-to-site builder for websites, stores and web apps; edit by chat or point-and-click, publish to your own domain, white-label for agencies.
@@ -255,7 +255,6 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [Official MCP servers](https://github.com/modelcontextprotocol/servers) 🟢 — Reference implementations (filesystem, git, GitHub, Slack, etc).
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) 🟢 🆓 — Native macOS app whose built-in MCP server lets coding agents see and drive the Android Emulator and phones: screenshots and UI tree in dp, taps, logcat, dark mode, font scale, RTL.
 - [Seedream MCP](https://github.com/AceDataCloud/SeedreamMCP) 🟢 💰 — Splits a reference image into positioned PNG layers that coding agents can use as separate interface assets.
-- [Seele MCP](https://www.seeles.ai/mcp) 💰 — A remote MCP server that lets coding agents create a game and apply playtest feedback to the same project.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) 🟢 🆓 🏠 — Local MCP server and CLI hygiene gate for AI coding agents that checks secrets, forbidden patterns, risky shell commands, and lint/typecheck/test status.
 - [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) 🟢 🆓 — Read-only, zero-dependency MIT MCP server (stdio & Streamable HTTP; Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`) for offline auditing of PDF redactions and metadata leaks via an O(N) `/FlateDecode` stream scanner, plus OOXML fidelity fixture and 16-benchmark voice-agent dataset lookups.
 - [Taskade CLI](https://github.com/taskade/cli) 🟢 🆓 💰 — CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, shows the change first, and shows why a connection fails.
