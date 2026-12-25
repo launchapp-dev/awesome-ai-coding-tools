@@ -179,6 +179,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 ## Testing & QA
 
 - [Agent QA](https://github.com/vostride/agent-qa) 🆓 🏠 — The self-improving QA agent for software teams, with natural-language web/mobile tests, persistent test memory, and self-healing flows.
+- [Byheart](https://github.com/pzzaworks/byheart) 🟢 🆓 — Rust CLI that checks the imports a coding agent wrote from memory, without looking them up, against the packages you have installed.
 - [Qodo Cover](https://www.qodo.ai/products/qodo-cover/) 🟢 — Auto-generates regression tests with coverage targets.
 - [Checksum](https://checksum.ai/) 💰 — AI-generated end-to-end tests from real user behavior.
 - [Emuly](https://github.com/codewarnab/emuly) 🟢 🆓 🏠 — Free Android emulator in the cloud that runs in your own GitHub Codespaces, with a CLI and HTTP API so coding agents can install apps, tap, type and take screenshots to test mobile apps.
@@ -194,6 +195,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Sourcegraph](https://sourcegraph.com/) 💰 🆓 ⭐ — Code search + Cody AI across massive codebases.
 - [Greptile](https://www.greptile.com/) 💰 — API for codebase Q&A.
 - [Aider Repo Map](https://aider.chat/docs/repomap.html) 🟢 — Repo-map approach for giving LLMs codebase context.
+- [Trodden](https://github.com/pzzaworks/trodden) 🟢 🆓 — Rust CLI that finds the files coding agents looked for and never found in their session logs, and writes signs to the real ones.
 
 ## Documentation Generation
 
@@ -296,6 +298,7 @@ Frontier and open-weight models with strong code performance.
 - [Sharpen](https://github.com/melthond/sharpen) 🟢 🆓 — Claude Code plugin that, when turned on, rewrites each eligible prompt into a specific one using the conversation, the codebase and the installed skills, agents and MCP tools, and shows it for approval before any work starts.
 - [SoloPup Memory](https://github.com/OakcoderX/solopup-memory) 🟢 — Public-beta DeepSeek Harness text-memory plugin preserving source-linked project decisions, global/project scope and correction history through lexical recall.
 - [Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) 🟢 — Local-first Rust CLI/TUI for coding-agent memory with SQLite/FTS recall, forgetting, audit reports, and consolidation.
+- [Unsaid](https://github.com/pzzaworks/unsaid) 🟢 🆓 — Rust CLI that gives one prompt to several coding agents and lists the decisions the prompt left open.
 
 ## Learning Resources
 
