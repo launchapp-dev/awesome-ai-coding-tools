@@ -172,6 +172,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [IonWarp](https://ionwarp.com/) 💰 🆓 — AI code review for GitHub pull requests that adds specialist reviewers (security, docs, logs and errors) per diff and publishes an open benchmark of review apps and models.
 - [Bito](https://bito.ai/) 💰 🆓 — AI code review, context engine and model router for coding agents.
 - [Ellipsis](https://www.ellipsis.dev/) 💰 🆓 — Managed agent platform that runs Claude Code, Codex and Gemini agents in the cloud from config files in your repo, with a free tier.
+- [Enhanciar](https://enhanciar.in/) 💰 — AI pull-request review with your whole codebase as context, and answers about the code with a link to every source.
 - [Diamond by Graphite](https://graphite.com/features/ai-reviews) 💰 — PR review built into Graphite's stack.
 - [Kodus](https://kodus.io/) 🟢 🆓 💰 🏠 — Open-source AI code review platform that reviews pull requests with repository context, custom rules, BYOK, and self-hosting support.
 - [MergeProof](https://mergeproof.kasumi-lab.duckdns.org) 🆓 — Deterministic evidence receipts for AI-written pull requests: diff churn, test ratio, risky paths, and a 0–10 score with shareable cards and badges.
