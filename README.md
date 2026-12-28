@@ -187,6 +187,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Checksum](https://checksum.ai/) 💰 — AI-generated end-to-end tests from real user behavior.
 - [Emuly](https://github.com/codewarnab/emuly) 🟢 🆓 🏠 — Free Android emulator in the cloud that runs in your own GitHub Codespaces, with a CLI and HTTP API so coding agents can install apps, tap, type and take screenshots to test mobile apps.
 - [Meticulous](https://www.meticulous.ai/) 💰 — Auto-generates and maintains UI tests.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) 🟢 🆓 🏠 — Deterministic AI tests for APIs, browsers and load, written in plain English and YAML.
 - [Momentic](https://momentic.ai/) 💰 — Low-code AI testing platform.
 - [Sedum](https://github.com/sedum-dev/sedum) 🟢 🆓 — Plain-English browser tests on Playwright that hand failures to your coding agent as a Markdown report.
 - [TestSprite](https://www.testsprite.com) 💰 🆓 — AI testing agent that runs end-to-end and API tests against a live app and hands each failure back to the coding agent through an open-source CLI.
