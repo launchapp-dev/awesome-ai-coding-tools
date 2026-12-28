@@ -276,6 +276,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [deed.page](https://deed.page) 🆓 💰 — Static hosting a coding agent can publish to with one HTTP PUT or a remote MCP call, live at `<slug>.deed.page` with no signup on the free plan.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) 🟢 🆓 — Open-source CLI that scans coding-agent skills (OpenClaw/ClawHub `SKILL.md` bundles) for prompt injection, credential reads and remote-exec installers, with JSON/SARIF output and exit codes to gate skill installs in CI.
 - [Sweep](https://github.com/sweepai/sweep) 🟢 — AI coding assistant plugin for JetBrains IDEs.
+- [Zipline](https://zipline.fast) 🆓 💰 — Hosted Linux runners for GitHub Actions that a coding agent can set up through a pull request, with a CLI that lets it read the logs of a failed job, rerun it and wait for the result, all with `--json`.
 
 ## Models for Coding
 
