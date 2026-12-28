@@ -269,6 +269,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [Taskade CLI](https://github.com/taskade/cli) 🟢 🆓 💰 — CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, shows the change first, and shows why a connection fails.
 - [UCU](https://github.com/betoxf/universal-computer-use) 🟢 🆓 — Local macOS MCP server that lets Claude Code, OpenCode and other agents use desktop apps in the background without moving the pointer or taking focus.
 - [Zaru](https://myzaru.com/) 🆓 — Hosted MCP gateway that gives Claude Code, Cursor and other coding clients one endpoint for their tools.
+- [nene-motion-mcp-cli](https://github.com/tengbot/nene-motion-mcp-cli) 🟢 — Zero-dependency CLI to generate MCP configs (Claude Desktop, Cursor, VS Code, Claude Code) and probe the remote NENE Video 60fps motion-graphics MCP endpoint.
 
 ## DevOps & CI/CD
 
