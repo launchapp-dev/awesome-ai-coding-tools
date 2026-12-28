@@ -289,6 +289,7 @@ Frontier and open-weight models with strong code performance.
 - **Gateways:** [Outrun](https://outrun.to) 💰 — Prepaid AI API for coding agents such as Claude Code, Cline, OpenCode and Roo Code, with one key for OpenAI, Anthropic Messages and Gemini format endpoints across 100+ models, from $5.
 - **Gateways:** [QCode](https://qcode.cc) 💰 — Independent API service for coding agents such as Claude Code, Codex CLI and Gemini CLI, with one key for Anthropic Messages, OpenAI and Gemini protocol endpoints and regional routing (api.qcode.cc, asia.qcode.cc, us.qcode.cc); personal plans from $9 / 30 days, pay-as-you-go packs from $4 (7 days).
 - **Gateways:** [Vectoree](https://vectoree.ai) 💰 — Pay-as-you-go OpenAI-compatible gateway for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek, plus auth, Postgres and object storage, a CLI and agent skill, and a $5 welcome credit after CLI login and project link
+- [**CoderPlan**](https://coderplan.ai) 💰 — Pay-as-you-go relay covering 51 Claude and GPT family models for coding agents, with cache-optimized pricing for long agent sessions and credits priced at 1 CNY = 1 USD.
 
 ## Prompt & Context Engineering
 
