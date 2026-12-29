@@ -196,6 +196,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Momentic](https://momentic.ai/) 💰 — Low-code AI testing platform.
 - [Sedum](https://github.com/sedum-dev/sedum) 🟢 🆓 — Plain-English browser tests on Playwright that hand failures to your coding agent as a Markdown report.
 - [TestSprite](https://www.testsprite.com) 💰 🆓 — AI testing agent that runs end-to-end and API tests against a live app and hands each failure back to the coding agent through an open-source CLI.
+- [VibeTest](https://vibetest.cloud) 💰 — Claude Code plugin that explores changed features, generates and records browser and mobile tests, and uses a separate reviewer to judge recordings, with a one-time allowance of 3 quick tests and 1 full test before a paid subscription.
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) 🟢 — A thin trusted-host experiment runner for historical Ledger tasks, supplied coding prompts, and workflows.
 
 ## Code Search & Codebase Intelligence
