@@ -264,6 +264,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [MCP Specification](https://modelcontextprotocol.io/) — The spec.
 - [mcp-agent](https://github.com/lastmile-ai/mcp-agent) 🟢 — Build agents on top of MCP.
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) — Cloud memory shared across AI Agents such as Claude Code, Codex, Cursor and OpenCode, through a stdio MCP server, CLI and host adapters.
+- [nene-motion-mcp-cli](https://github.com/tengbot/nene-motion-mcp-cli) 🟢 — Zero-dependency CLI to generate MCP configs (Claude Desktop, Cursor, VS Code, Claude Code) and probe the remote NENE Video 60fps motion-graphics MCP endpoint.
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) 🆓 — Hosted MCP server and agent plugin (Claude Code, Codex, Gemini CLI) that lets coding agents check npm packages for malware, known vulnerabilities, maintainer changes and install scripts before installing them, with no API key.
 - [Official MCP servers](https://github.com/modelcontextprotocol/servers) 🟢 — Reference implementations (filesystem, git, GitHub, Slack, etc).
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) 🟢 🆓 — Native macOS app whose built-in MCP server lets coding agents see and drive the Android Emulator and phones: screenshots and UI tree in dp, taps, logcat, dark mode, font scale, RTL.
