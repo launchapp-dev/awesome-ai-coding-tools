@@ -299,6 +299,7 @@ Frontier and open-weight models with strong code performance.
 - [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) 🟢 🆓 — Zero-dependency Rust CLI that locally compresses prompts and context, estimates tokens, dedupes logs, compacts JSON, and summarizes long Claude chats to stretch usage limits.
 - [Clogmeter](https://clogmeter.vercel.app) 🆓 💰 — Browser-only AGENTS.md / CLAUDE.md / Cursor rules / skills inspector: token weight, duplicate and conflict detection, trimmed export.
 - [Cursor Rules](https://cursor.com/docs/context/rules) — Cursor's rules format (also adopted by other tools).
+- [DSH Explore](https://dshapp.ai/) 🆓 — DeepSeek Harness plugin for trying interactive examples in the sidebar and drafting coding prompts that retain the original source.
 - [FewerOC](https://github.com/RUBRIC2013/FewerOC) 🆓 — Free, non-open-source OpenCode V2 plugin that deterministically trims redundant old tool results before each request and keeps digest-verified recovery handles to restore omitted content.
 - [files-to-prompt](https://github.com/simonw/files-to-prompt) 🟢 — CLI to bundle files into a prompt.
 - [Loadout](https://loadout-blush.vercel.app) 🆓 — Free + Pro version-pinned AI coding rule packs for Cursor, Copilot, Continue, Aider, Windsurf, and Codex so agents follow project conventions.
