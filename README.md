@@ -86,6 +86,7 @@ Agents that take a goal and execute multi-step work — planning, editing, testi
 Lower-level CLI tooling that pairs with agents or runs solo.
 
 - [Animus (ao-cli)](https://github.com/launchapp-dev/animus-cli) 🟢 ⭐ — Autonomous agent orchestrator. YAML workflows, daemon scheduling, multi-model routing across Claude/Gemini/GPT.
+- [Agent Preflight](https://github.com/gamail767yo-a11y/agent-preflight) 🟢 — Read-only Linux Go CLI that checks evidence for a same-user local dev-server listener against the intended Git checkout before a coding agent acts.
 - [Agent Role Contracts](https://github.com/suirindo/agent-role-contracts) 🟢 — Offline Node.js CLI that checks declared coding-agent task scopes, review separation, and handoffs before dispatch without granting execution authority or enforcing runtime permissions.
 - [agent-onboard](https://github.com/dingjiai/agent-onboard) 🟢 🆓 — One-command installer and configurator for Codex CLI, Claude Code, and Antigravity CLI on Windows, macOS, and Linux, with no WSL, admin rights, or preinstalled Node.js; bring your own API key.
 - [agent-watch](https://github.com/soul-sol/agent-watch) 🟢 — POSIX shell scripts that classify background Claude Code and Codex jobs from process, exit-code, and log-tail signals, plus credential-free transport preflight.
