@@ -312,6 +312,7 @@ Frontier and open-weight models with strong code performance.
 - [files-to-prompt](https://github.com/simonw/files-to-prompt) 🟢 — CLI to bundle files into a prompt.
 - [Loadout](https://loadout-blush.vercel.app) 🆓 — Free + Pro version-pinned AI coding rule packs for Cursor, Copilot, Continue, Aider, Windsurf, and Codex so agents follow project conventions.
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) 🟢 🏠 — Self-hosted web app and CLI that turn one set of coding rules into the rule files of 30 tools (AGENTS.md, CLAUDE.md, Cursor rules, Copilot instructions and more), with blueprints a team can share.
+- [Memory Checkup](https://github.com/Matteo-Manzoni/memory-checkup) 🟢 🆓 — Python script that shows which rules and memories never reach Claude Code or Codex: lines past the load limit, dead imports, and an AGENTS.md that is skipped because a CLAUDE.md stands beside it.
 - [Repomix](https://github.com/yamadashy/repomix) 🟢 — Pack a repo into a single file for LLM context.
 - [RulesFile](https://rulesfile.com/) 🆓 — Free in-browser generator for AGENTS.md, CLAUDE.md, Cursor `.mdc` rules, Copilot instructions, Windsurf rules and GEMINI.md, with ready-made rules for each tech stack and no sign-up.
 - [Sharpen](https://github.com/melthond/sharpen) 🟢 🆓 — Claude Code plugin that, when turned on, rewrites each eligible prompt into a specific one using the conversation, the codebase and the installed skills, agents and MCP tools, and shows it for approval before any work starts.
