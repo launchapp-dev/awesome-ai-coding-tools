@@ -245,6 +245,7 @@ For when you want to own the stack.
 - [LM Studio](https://lmstudio.ai/) 🆓 🏠 — Local LLM desktop UI.
 - [Ruvo](https://github.com/nri99/ruvo) 🟢 🆓 🏠 — Local-first coding agent for the terminal and a web UI that runs on your own GPU via llama.cpp and checks its own work after every edit.
 - [Sillage](https://github.com/MarlBurroW/sillage) 🟢 🏠 - Mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine; sessions that outlive the client, full-text search across conversations, an IDE panel and an installable PWA. Single Docker container.
+- [TapDesk](https://wangyanshang.github.io/tapdesk/) 🆓 🏠 💰 — Native Android, iOS, Apple Watch, and macOS cockpit for monitoring and approving remote Claude Code and Codex CLI sessions over end-to-end encrypted LAN, Tailscale, or the MIT-licensed self-hosted [tapdesk-relay](https://github.com/wangyanshang/tapdesk-relay) on Cloudflare Workers Durable Objects and Go.
 
 ## Model Context Protocol (MCP)
 
