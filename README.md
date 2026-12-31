@@ -322,6 +322,7 @@ Frontier and open-weight models with strong code performance.
 
 ## Learning Resources
 
+- [AI Coding CLI Limits & Breaking Changes](https://lidnight.app/en/intel/ai-coding-cli-limits.html) 🆓 — Primary-source reference tracking official versions, default models, and rate or context limits for Claude Code, OpenAI Codex CLI, GitHub Copilot CLI, Gemini CLI, and OpenCode.
 - [AIHOT Coding Model Leaderboard](https://aihot.news/leaderboard/category/coding) 🆓 — Chinese-language comparison of coding models using published third-party benchmark results for software engineering and terminal tasks.
 - [Anthropic's Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Patterns for production agents.
 - [Codex_King](https://github.com/lsszz2100/Codex_King) 🟢 🆓 — Korean 100-chapter guide from Codex CLI setup to a one-person SaaS, covering config.toml, AGENTS.md, MCP, Skills, Hooks and the SDK.
