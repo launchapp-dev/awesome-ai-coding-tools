@@ -279,6 +279,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) 🟢 🆓 🏠 — Local MCP server and CLI hygiene gate for AI coding agents that checks secrets, forbidden patterns, risky shell commands, and lint/typecheck/test status.
 - [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) 🟢 🆓 — Read-only, zero-dependency MIT MCP server (stdio & Streamable HTTP; Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`) for offline auditing of PDF redactions and metadata leaks via an O(N) `/FlateDecode` stream scanner, plus OOXML fidelity fixture and 16-benchmark voice-agent dataset lookups.
 - [Taskade CLI](https://github.com/taskade/cli) 🟢 🆓 💰 — CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, shows the change first, and shows why a connection fails.
+- [TestMu Embody](https://github.com/LambdaTest/embody) 🆓 💰 — Hosted MCP server that leases a coding agent a Mac, Linux VM, iOS Simulator, Android emulator or real phone to install a build, tap through it and read the device logs, with an Apache-2.0 CLI and skills.
 - [UCU](https://github.com/betoxf/universal-computer-use) 🟢 🆓 — Local macOS MCP server that lets Claude Code, OpenCode and other agents use desktop apps in the background without moving the pointer or taking focus.
 - [Zaru](https://myzaru.com/) 🆓 — Hosted MCP gateway that gives Claude Code, Cursor and other coding clients one endpoint for their tools.
 
