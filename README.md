@@ -302,6 +302,7 @@ Frontier and open-weight models with strong code performance.
 - **Open weights:** [Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder), [DeepSeek-Coder](https://github.com/deepseek-ai/DeepSeek-Coder), [Codestral](https://mistral.ai/news/codestral/), [StarCoder2](https://github.com/bigcode-project/starcoder2)
 - **Gateways:** [Outrun](https://outrun.to) 💰 — Prepaid AI API for coding agents such as Claude Code, Cline, OpenCode and Roo Code, with one key for OpenAI, Anthropic Messages and Gemini format endpoints across 100+ models, from $5.
 - **Gateways:** [QCode](https://qcode.cc) 💰 — Independent API service for coding agents such as Claude Code, Codex CLI and Gemini CLI, with one key for Anthropic Messages, OpenAI and Gemini protocol endpoints and regional routing (api.qcode.cc, asia.qcode.cc, us.qcode.cc); personal plans from $9 / 30 days, pay-as-you-go packs from $4 (7 days).
+- **Gateways:** [TrustedRouter](https://trustedrouter.com?utm_source=awesome-ai-coding-tools) 🟢 💰 — Pay-as-you-go OpenAI- and Anthropic-compatible router with setup guides for Claude Code and OpenCode, 1,000+ models behind one key, Apache-2.0 source, and published attestation evidence for the gateway build it runs.
 - **Gateways:** [Vectoree](https://vectoree.ai) 💰 — Pay-as-you-go OpenAI-compatible gateway for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek, plus auth, Postgres and object storage, a CLI and agent skill, and a $5 welcome credit after CLI login and project link
 
 ## Prompt & Context Engineering
