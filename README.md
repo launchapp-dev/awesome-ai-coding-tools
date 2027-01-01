@@ -291,6 +291,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) 🟢 🆓 — Open-source CLI that scans coding-agent skills (OpenClaw/ClawHub `SKILL.md` bundles) for prompt injection, credential reads and remote-exec installers, with JSON/SARIF output and exit codes to gate skill installs in CI.
 - [MOTSELL Compose Migration Preflight](https://github.com/motsell/compose-migration-preflight) 🟢 🆓 — Read-only MIT-0 skill package (SKILL.md) for reviewing sanitized Docker Compose JSON snapshots before host cutover or service splits.
 - [Sweep](https://github.com/sweepai/sweep) 🟢 — AI coding assistant plugin for JetBrains IDEs.
+- [TestMu Embody Runners](https://www.testmuai.com/support/docs/embody-runners/) 🆓 💰 — Hosted Linux and macOS runners for GitHub Actions, for repositories owned by a GitHub organization, whose jobs and logs a coding agent can read over MCP to diagnose a failed run.
 - [Zipline](https://zipline.fast) 🆓 💰 — Hosted Linux runners for GitHub Actions that a coding agent can set up through a pull request, with a CLI that lets it read the logs of a failed job, rerun it and wait for the result, all with `--json`.
 
 ## Models for Coding
