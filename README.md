@@ -236,6 +236,7 @@ Prompt-to-app tools — for prototyping or full apps.
 
 For when you want to own the stack.
 
+- [9RouterX](https://github.com/yanstd888/9routerx) 🆓 — MIT-licensed self-hosted LLM gateway in a single Go binary with an embedded dashboard, OpenAI- and Anthropic-compatible endpoints, multi-provider failover, and per-key daily USD budgets for Claude Code, Cursor, Cline, and Codex.
 - [A7s Builder](https://github.com/A7s-AI/a7s-builder) 🟢 🏠 — MIT-licensed agent-driven full-stack app starter for Codex, Claude Code, and compatible coding agents that generates and deploys TanStack Start apps onto your own Cloudflare account (Workers, D1, R2, and `cf` CLI) with built-in billing, i18n, and an admin console.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) 🟢 🏠 — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility for coding tools, key-pool failover, rate limits, and prepaid usage billing.
 - [AndCode](https://github.com/yuga-hashimoto/and-code) 🟢 🏠 — Native Android client for OpenCode, Claude Code, OpenAI Codex, and Google Antigravity that runs coding agents on-device in an embedded Linux sandbox or connects to remote servers with full workspace, diff, git, and terminal support.
