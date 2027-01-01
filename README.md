@@ -193,6 +193,7 @@ Tools that review pull requests, suggest improvements, or gate merges.
 - [Agent QA](https://github.com/vostride/agent-qa) 🆓 🏠 — The self-improving QA agent for software teams, with natural-language web/mobile tests, persistent test memory, and self-healing flows.
 - [Qodo Cover](https://www.qodo.ai/products/qodo-cover/) 🟢 — Auto-generates regression tests with coverage targets.
 - [Checksum](https://checksum.ai/) 💰 — AI-generated end-to-end tests from real user behavior.
+- [Cotton](https://www.heycotton.app/testing) 💰 🆓 — Website testing tool that generates checks and runs them in Chrome, identifies what triggers each bug, and exports the findings to coding assistants such as Claude Code and Cursor.
 - [Emuly](https://github.com/codewarnab/emuly) 🟢 🆓 🏠 — Free Android emulator in the cloud that runs in your own GitHub Codespaces, with a CLI and HTTP API so coding agents can install apps, tap, type and take screenshots to test mobile apps.
 - [Meticulous](https://www.meticulous.ai/) 💰 — Auto-generates and maintains UI tests.
 - [MiniPerf](https://github.com/MaxoPerf/miniperf) 🟢 🆓 🏠 — Deterministic AI tests for APIs, browsers and load, written in plain English and YAML.
