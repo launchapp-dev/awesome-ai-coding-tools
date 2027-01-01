@@ -310,6 +310,7 @@ Frontier and open-weight models with strong code performance.
 - [Clogmeter](https://clogmeter.vercel.app) 🆓 💰 — Browser-only AGENTS.md / CLAUDE.md / Cursor rules / skills inspector: token weight, duplicate and conflict detection, trimmed export.
 - [Coding with Agents: TDD Prompt Generator](https://codingwithagents.io/tools/agents/tdd-prompt/) 🆓 — Browser-based builder that turns acceptance criteria and a test command into a test-first prompt for a coding assistant.
 - [Cursor Rules](https://cursor.com/docs/context/rules) — Cursor's rules format (also adopted by other tools).
+- [DinGo for Codex](https://github.com/Cedar15243/dingo-for-codex) 🆓 — Chinese-language add-on for Codex on Windows that lets you compare prompt rewrites and edit a suggested follow-up before sending (model charges may apply).
 - [DSH Explore](https://dshapp.ai/) 🆓 — DeepSeek Harness plugin for trying interactive examples in the sidebar and drafting coding prompts that retain the original source.
 - [FewerOC](https://github.com/RUBRIC2013/FewerOC) 🆓 — Free, non-open-source OpenCode V2 plugin that deterministically trims redundant old tool results before each request and keeps digest-verified recovery handles to restore omitted content.
 - [files-to-prompt](https://github.com/simonw/files-to-prompt) 🟢 — CLI to bundle files into a prompt.
