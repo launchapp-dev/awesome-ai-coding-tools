@@ -266,6 +266,7 @@ Anthropic's open standard for connecting AI tools to data sources and capabiliti
 - [EazyReader](https://eazyreader.ai) 🆓 — Hosted MCP server that lets a coding agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) 🟢 — Pythonic MCP server framework.
 - [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) 🟢 🆓 💰 — MCP server that lets coding agents search the web and scrape docs pages to Markdown, with a hosted endpoint that works without an API key.
+- [GenPlenty MCP](https://github.com/CreativeValue/genplenty-mcp) 💰 — Hosted MCP server that lets Claude Code, Codex and Cursor quote a visual asset for a page, submit an authorized render and retrieve the result.
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) 🟢 🆓 💰 — Hosted MCP server that lets coding agents search the web and fetch docs pages as clean Markdown, with 100K free requests a month on a `KEENABLE_API_KEY`.
 - [Kilobat CLI](https://github.com/72-Hands/kilobat-cli) 🟢 🆓 — Local macOS CLI and stdio MCP server for coding agents to diagnose failed API connections and check network conditions before downloads.
 - [Kipt](https://kipt.me) 🆓 💰 — Hosted MCP server (Streamable HTTP, GitHub OAuth) that serves your prompts and agent skills, kept as files in your own GitHub repo, to Claude Code, Codex, Cursor and any MCP client.
