@@ -109,6 +109,7 @@ Lower-level CLI tooling that pairs with agents or runs solo.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) 🟢 — Records a coding-agent run below the harness, then replays it offline against the recorded bytes with no model called.
 - [Ponder](https://github.com/Quinnod345/ponder) 🟢 - Zero-dependency Node.js CLI and Agent Skill that gates coding-agent plans and diffs on a 7-step multi-role deliberation state machine, 1.00 unit coverage, convergence checks, and an append-only JSONL review ledger.
 - [shell-gpt (sgpt)](https://github.com/TheR1D/shell_gpt) 🟢 — Shell command generation and chat.
+- [superblood](https://github.com/yanstd888/superblood) 🟢 🆓 🏠 — Pre-alpha coding-agent harness in Blood with quota-aware 429 fallback, Telegram supervision, scope-lock, and secret redaction.
 - [Talavine Code](https://github.com/scrossen/talavine-code) 🟢 🏠 — C# desktop and CLI coding harness with API models, coding CLI backends, local Ollama models, and cross-model review.
 - [unsent](https://github.com/GeiserX/unsent) 🟢 — Go CLI that saves the prompt you are still typing in Claude Code, Codex, pi and agy every 0.4 seconds and recovers it after a crash, a closed window or a reboot.
 - [voice-line](https://github.com/mdad-elec/voice-line) 🟢 🏠 — Voice interface that drives your Claude Code, Codex, OpenCode and Antigravity sessions over a phone or browser call, reading back what each one did since your last call and taking spoken commands, with a CPU-only speech stack whose echo gate keeps it from cutting itself off.
